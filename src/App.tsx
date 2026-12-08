@@ -4,7 +4,7 @@ import './styles/app.css'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="min-h-screen bg-light-background text-main-text">
         <AppRoutes />
       </div>
