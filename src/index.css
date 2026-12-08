@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-navy: #101D35;
+  --color-teal: #14B8A6;
+  --color-cyan: #38BDF8;
+  --color-white: #FFFFFF;
+  --color-light-background: #F5F7FA;
+  --color-main-text: #1E293B;
+  --color-border: #E2E8F0;
+  --color-muted: #64748B;
+  --font-sans: "Aptos", "Segoe UI", sans-serif;
+  --font-display: "Georgia", "Times New Roman", serif;
+  --radius-card: 0.75rem;
+  --shadow-card: 0 1px 3px rgb(16 29 53 / 0.08), 0 8px 24px rgb(16 29 53 / 0.04);
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    color: var(--color-main-text);
+    background: var(--color-light-background);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+    font-weight: 400;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  button,
+  a {
+    font: inherit;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  ::selection {
+    color: var(--color-white);
+    background: var(--color-primary-navy);
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-teal text-primary-navy hover:bg-teal/90;
+  }
+
+  .btn-secondary {
+    @apply border border-border bg-white text-primary-navy hover:bg-light-background;
+  }
+
+  .card {
+    @apply rounded-card border border-border bg-white p-5 shadow-card;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+
+  .badge-teal {
+    @apply bg-teal/15 text-primary-navy;
+  }
+
+  .badge-cyan {
+    @apply bg-cyan/15 text-primary-navy;
+  }
+}

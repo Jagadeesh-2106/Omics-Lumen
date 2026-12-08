@@ -1,0 +1,53 @@
+.about-page { display: grid; gap: 34px; }
+.about-page .page-header { margin-bottom: 0; }
+.about-intro-panel { display: grid; grid-template-columns: 46px minmax(0, 1fr); align-items: start; gap: 15px; padding: 24px; background: var(--color-white); border: 1px solid var(--color-border); border-left: 3px solid var(--color-teal); border-radius: 7px; }
+.about-intro-mark, .about-card-icon { display: grid; width: 40px; height: 40px; place-items: center; color: #0f766e; background: #e6f7f5; border-radius: 7px; }
+.about-intro-panel h2, .about-section-heading h2, .about-contact-copy h2 { margin: 6px 0 0; color: var(--color-primary-navy); font-family: var(--font-display); font-size: 27px; font-weight: 400; line-height: 1.25; }
+.about-intro-panel > div:last-child > p:last-child { max-width: 790px; margin: 11px 0 0; color: #526277; font-size: 13px; line-height: 1.7; }
+.about-vision-mission { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.about-statement-card { padding: 21px; background: #f0fdfa; border: 1px solid #cceee8; border-radius: 7px; }
+.about-mission-card { background: #f0f7fc; border-color: #d7eaf5; }
+.about-mission-card .about-card-icon { color: #0369a1; background: #e0f2fe; }
+.about-statement-card .section-kicker { margin-top: 15px; color: #0f766e; }
+.about-mission-card .section-kicker { color: #0369a1; }
+.about-statement-card h2 { max-width: 450px; margin: 6px 0 0; color: var(--color-primary-navy); font-size: 17px; font-weight: 650; line-height: 1.45; }
+.about-statement-card > p:last-child { margin: 9px 0 0; color: #526277; font-size: 12px; line-height: 1.65; }
+.about-section { display: grid; gap: 18px; }
+.about-section-heading h2 { font-size: 29px; }
+.about-section-heading > p:last-child:not(.section-kicker) { max-width: 650px; margin: 9px 0 0; color: var(--color-muted); font-size: 12px; line-height: 1.6; }
+.about-objectives-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.about-objective { min-width: 0; padding: 17px; background: var(--color-white); border: 1px solid var(--color-border); border-radius: 6px; }
+.about-objective > svg { color: #0f766e; }
+.about-objective h3 { margin: 13px 0 0; color: var(--color-primary-navy); font-size: 13px; font-weight: 650; line-height: 1.4; }
+.about-objective p { margin: 7px 0 0; color: var(--color-muted); font-size: 11px; line-height: 1.6; }
+.about-architecture-section { padding: 24px; background: #f8fafc; border: 1px solid var(--color-border); border-radius: 7px; }
+.architecture-list { display: grid; border-top: 1px solid var(--color-border); }
+.architecture-row { display: grid; grid-template-columns: 36px 34px minmax(130px, .6fr) minmax(170px, 1.4fr) auto; align-items: center; gap: 12px; min-height: 58px; border-bottom: 1px solid var(--color-border); }
+.architecture-number { color: #0f766e; font-size: 10px; font-weight: 700; }
+.architecture-icon { display: grid; width: 30px; height: 30px; place-items: center; color: #0f766e; background: #e6f7f5; border-radius: 5px; }
+.architecture-layer { color: var(--color-primary-navy); font-size: 12px; font-weight: 650; }
+.architecture-technology { color: #475569; font-size: 11px; }
+.architecture-status, .roadmap-status { width: fit-content; padding: 5px 7px; color: #0f766e; background: #e6f7f5; border-radius: 3px; font-size: 9px; font-weight: 650; white-space: nowrap; }
+.architecture-status.is-planned, .roadmap-status { color: #64748b; background: #f1f5f9; }
+.about-roadmap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.roadmap-item { position: relative; display: grid; grid-template-columns: 30px minmax(0, 1fr); align-content: start; gap: 10px; min-height: 145px; padding: 15px 20px 15px 0; border-top: 1px solid #cbd5e1; }
+.roadmap-phase { color: #0f766e; font-size: 11px; font-weight: 750; }
+.roadmap-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.roadmap-title-row h3 { margin: 0; color: var(--color-primary-navy); font-size: 12px; font-weight: 650; }
+.roadmap-status.is-current { color: #0f766e; background: #e6f7f5; }
+.roadmap-copy > p { margin: 8px 0 0; color: var(--color-muted); font-size: 10px; line-height: 1.6; }
+.roadmap-arrow { position: absolute; top: 50%; right: 6px; color: #94a3b8; transform: translateY(-50%); }
+.roadmap-item:last-child .roadmap-arrow { display: none; }
+.about-contact-section { display: grid; grid-template-columns: minmax(220px, .8fr) minmax(0, 1.2fr); gap: 30px; padding: 25px; background: var(--color-primary-navy); border-radius: 7px; }
+.about-contact-copy .section-kicker { color: #70d7cb; }
+.about-contact-copy h2 { color: var(--color-white); font-size: 25px; }
+.about-contact-copy > p:last-child { margin: 10px 0 0; color: #c3cfde; font-size: 11px; line-height: 1.65; }
+.about-contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.about-contact-fields label { display: grid; gap: 6px; color: #e2e8f0; font-size: 10px; font-weight: 600; }
+.about-contact-fields label:last-child { grid-column: 1 / -1; }
+.about-contact-fields input { width: 100%; min-height: 37px; padding: 8px 10px; color: var(--color-main-text); background: var(--color-white); border: 1px solid #53627a; border-radius: 4px; font: inherit; font-size: 11px; }
+.about-contact-fields input::placeholder { color: #94a3b8; }
+.about-contact-fields input:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+@media (max-width: 1050px) { .about-objectives-grid, .about-roadmap { grid-template-columns: repeat(2, minmax(0, 1fr)); } .architecture-row { grid-template-columns: 30px 32px minmax(115px, .6fr) minmax(150px, 1.4fr) auto; gap: 8px; } }
+@media (max-width: 700px) { .about-page { gap: 28px; } .about-intro-panel { grid-template-columns: minmax(0, 1fr); padding: 19px; } .about-intro-panel h2, .about-section-heading h2 { font-size: 24px; } .about-vision-mission, .about-objectives-grid, .about-roadmap, .about-contact-section { grid-template-columns: minmax(0, 1fr); } .architecture-row { grid-template-columns: 26px 30px minmax(0, 1fr) auto; padding-block: 9px; } .architecture-technology { grid-column: 3; grid-row: 2; padding-bottom: 2px; } .architecture-status { grid-column: 4; grid-row: 1 / span 2; } .roadmap-item { min-height: auto; padding-bottom: 20px; } .roadmap-arrow { top: auto; right: 8px; bottom: -9px; transform: rotate(90deg); } .about-contact-section { gap: 22px; padding: 21px; } }
+@media (max-width: 440px) { .about-contact-fields { grid-template-columns: minmax(0, 1fr); } .about-contact-fields label:last-child { grid-column: auto; } }
